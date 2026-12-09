@@ -171,8 +171,6 @@ header.scrolled{background:rgba(251,247,239,.86);-webkit-backdrop-filter:blur(18
 .methods{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;counter-reset:m}
 .method{position:relative;overflow:hidden;isolation:isolate;padding:34px 30px 36px;border-radius:var(--radius);background:var(--card);border:1px solid var(--line);box-shadow:var(--lift);transition:transform .7s var(--ease),box-shadow .7s var(--ease)}
 .method:hover{transform:translateY(-8px);box-shadow:var(--lift-2)}
-.method::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;background:var(--c,var(--saffron));transform:scaleX(.22);transform-origin:left;transition:transform .8s var(--ease)}
-.method:hover::before{transform:scaleX(1)}
 .method::after{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:0;transition:opacity .5s;background:radial-gradient(340px circle at var(--mx,50%) var(--my,50%),color-mix(in srgb,var(--c,var(--saffron)) 22%,transparent),transparent 62%)}
 .method:hover::after{opacity:1}
 .method:nth-child(1){--c:var(--saffron)}.method:nth-child(2){--c:var(--coral)}.method:nth-child(3){--c:var(--sky)}

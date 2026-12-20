@@ -2,138 +2,186 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="theme-color" content="#0F1F3D"><meta name="description" content="Cours particuliers d’anglais pour enfants à Casablanca et en ligne, avec Hamza, professeur certifié TEFL. Une approche bienveillante et personnalisée.">
+<meta name="theme-color" content="#FFFFFF"><meta name="description" content="Cours particuliers d’anglais pour enfants et adolescents à Casablanca et en ligne, avec Hamza, professeur certifié TEFL. Anglais scolaire, Bac, débutants et conversation.">
 <title>The Teacher.ma — L’anglais, à son rythme.</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2732%27%20fill=%27%230F1F3D%27/%3E%3Cg%20fill=%27none%27%20stroke-width=%274.6%27%20stroke-linecap=%27round%27%3E%3Cpath%20d=%27M16%2016h20M26%2016v27%27%20stroke=%27%23FAF8F3%27/%3E%3Cpath%20d=%27M28%2026h20M38%2026v26%27%20stroke=%27%23FF6A3D%27/%3E%3C/g%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns=%27http://www.w3.org/2000/svg%27%20viewBox=%270%200%2064%2064%27%3E%3Crect%20width=%2764%27%20height=%2764%27%20rx=%2732%27%20fill=%27%231E4FD6%27/%3E%3Cg%20fill=%27none%27%20stroke-width=%274.6%27%20stroke-linecap=%27round%27%3E%3Cpath%20d=%27M16%2016h20M26%2016v27%27%20stroke=%27%23ffffff%27/%3E%3Cpath%20d=%27M28%2026h20M38%2026v26%27%20stroke=%27%23A9C1FF%27/%3E%3C/g%3E%3C/svg%3E">
 <link rel="preload" href="assets/fonts/fraunces-latin-full-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/hanken-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/img/hero.jpg" as="image">
 <link rel="stylesheet" href="assets/teacher.css">
-<script>(function(d){if(!matchMedia('(prefers-reduced-motion: reduce)').matches){d.classList.add('tt-motion');setTimeout(function(){d.classList.remove('tt-motion')},3500)}})(document.documentElement)</script>
+<script>
+// CONFIGURATION
+// phone : numéro WhatsApp / téléphone, format international sans + ni espaces.
+// photo : chemin d’une photo de Hamza (ex. 'assets/img/hamza.jpg'), affichée dans « Le professeur ».
+// video : chemin MP4 ou URL HTTPS d’une vidéo de présentation. Tant qu’il est vide, rien ne s’affiche.
+window.CONFIG = { phone: '212644351240', photo: '', video: '', subtitles: '', website: 'https://theteacher.ma/' };
+</script>
 </head>
 <body>
-<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8M5 10v10h14V10M9 20v-7h6v7"/></symbol><symbol id="screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8m-4-4v4"/></symbol><symbol id="play" viewBox="0 0 24 24"><path d="m9 7 8 5-8 5z"/></symbol><symbol id="sound" viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8a6 6 0 0 1 0 8m3-11a10 10 0 0 1 0 14"/></symbol><symbol id="menu-icon" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol></svg>
+<svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true"><symbol id="menu-icon" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol></svg>
 <a class="skip" href="#main">Aller au contenu</a>
-<header><div class="wrap nav"><a class="logo" href="#main" aria-label="The Teacher.ma accueil"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M10 10h13M16.5 10v17" stroke="#FAF8F3"/><path d="M17 16h13M23.5 16v16" stroke="#FF6A3D"/></svg></span><span>the teacher<small>.ma</small></span></a><nav class="navlinks" id="navlinks" aria-label="Navigation principale"><a href="#cours">Les cours</a><a href="#methode">La méthode</a><a href="#professeur">Votre professeur</a><a href="#lecon">Mini-leçon</a><a href="#questions">Questions</a></nav><div class="hact"><button class="tsz" id="tsz" type="button" aria-label="Changer la taille du texte">Aa</button><a class="btn btn-sm" href="#contact">Parlons-en</a></div><button class="menu" id="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navlinks"><svg class="icon"><use href="#menu-icon"/></svg></button></div></header>
+<header><div class="wrap nav"><a class="logo" href="#top" aria-label="The Teacher.ma accueil"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke-width="2.6" stroke-linecap="round"><path d="M10 10h13M16.5 10v17" stroke="#fff"/><path d="M17 16h13M23.5 16v16" stroke="#A9C1FF"/></svg></span><span>the teacher<small>.ma</small></span></a><nav class="navlinks" id="navlinks" aria-label="Navigation principale"><a href="#cours">Les cours</a><a href="#programmes">Programmes</a><a href="#test">Test de niveau</a><a href="#professeur">Le professeur</a><a href="#questions">Questions</a></nav><div class="hact"><button class="tsz" id="tsz" type="button" aria-label="Changer la taille du texte">Aa</button><a class="btn" href="#contact">Nous contacter</a></div><button class="menu" id="menu" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="navlinks"><svg class="icon"><use href="#menu-icon"/></svg></button></div></header>
 <main id="main">
 
-<section class="hero">
-  <div class="hero-media" aria-hidden="true"><img src="assets/img/hero.jpg" alt="" fetchpriority="high"></div>
-  <div class="wrap hero-in">
-    <div class="hero-copy">
-      <p class="eyebrow">Cours d’anglais pour enfants · Casablanca & en ligne</p>
-      <h1>L’anglais,<br><em id="rot">à son rythme.</em></h1>
-      <p class="lead">Un accompagnement individuel pour que votre enfant découvre l’anglais, ose parler et progresse en confiance. À domicile ou en ligne, avec un professeur certifié TEFL.</p>
-      <div class="actions"><a class="btn" href="#contact">Réserver un premier échange</a><a class="btn btn-glass" href="#lecon">Essayer une mini-leçon</a></div>
-    </div>
-    <ul class="proof" aria-label="En bref">
-      <li><strong>Certifié TEFL</strong><span>Formé à l’enseignement de l’anglais</span></li>
-      <li><strong>Cours individuels</strong><span>Un enfant, toute l’attention</span></li>
-      <li><strong>Casablanca & en ligne</strong><span>Deux formats, un professeur</span></li>
-    </ul>
+<section class="hero" id="top"><div class="wrap hero-grid">
+  <div class="hero-copy">
+    <p class="eyebrow">Cours d’anglais · Casablanca & en ligne</p>
+    <h1>L’anglais,<br><em>à son rythme.</em></h1>
+    <p class="lead">Des cours individuels avec un professeur certifié TEFL : anglais scolaire, préparation au Bac, débutants et conversation. Chez vous à Casablanca, ou en ligne.</p>
+    <div class="actions"><a class="btn btn-solid" href="#cours">Choisir un format</a><a class="btn" href="#test">Faire le test de niveau</a></div>
   </div>
+  <figure class="anatomy" aria-label="Une phrase anglaise décomposée en sujet, verbe et compléments">
+    <div class="anatomy-paper" aria-hidden="true"></div>
+    <figcaption class="anatomy-top"><span>English, explained</span><span id="an-tag">Present perfect</span></figcaption>
+    <div class="sentence" id="sentence" lang="en"></div>
+    <p class="ipa" id="ipa" lang="en"></p>
+    <div class="anatomy-dots" id="an-dots" aria-hidden="true"></div>
+  </figure>
+</div>
+<div class="wrap"><ul class="proof"><li><strong>Certifié TEFL</strong><span>120 h de formation</span></li><li><strong>Cours individuels</strong><span>Un élève à la fois</span></li><li><strong>Casablanca & en ligne</strong><span>Deux formats, un professeur</span></li><li><strong>Français, darija, anglais</strong><span>Pour échanger avec les parents</span></li></ul></div>
 </section>
 
 <section class="section" id="cours"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Les cours</p><h2>À chacun son espace.</h2></div>
+  <div class="section-head"><p class="eyebrow">Les cours</p><h2>Deux façons d’apprendre.</h2><p class="intro">Cliquez sur un format pour voir exactement comment ça se passe, de la première prise de contact jusqu’aux cours.</p></div>
   <div class="formats">
-    <article class="format"><div class="symbol"><svg class="icon"><use href="#home"/></svg></div><h3>À domicile</h3><p>À Casablanca, dans un environnement familier. Des échanges et des activités adaptés à son niveau.</p><button class="btn btn-soft" data-format="À domicile">Choisir à domicile</button></article>
-    <article class="format format--dark"><div class="symbol"><svg class="icon"><use href="#screen"/></svg></div><h3>En ligne</h3><p>Des cours individuels en visioconférence, avec des supports interactifs. Une solution flexible, où que vous soyez.</p><button class="btn" data-format="En ligne">Choisir en ligne</button></article>
+    <a class="format" href="#/domicile">
+      <div class="format-art" aria-hidden="true"><svg viewBox="0 0 320 120"><path d="M0 104h320" class="ln"/><path d="M20 104V66h18v38M44 104V44h14v60M64 104V74h22v30M210 104V28l6-10 6 10v76M240 104V60h24v44M270 104V72h30v32" class="ln ln-soft"/><g class="mini-scooter"><circle cx="118" cy="94" r="9" class="ln"/><circle cx="156" cy="94" r="9" class="ln"/><path d="M118 94h14l6-14h14l4 14M146 80l4-14h8M134 80l4-16 10 2" class="ln"/><circle cx="142" cy="56" r="6" class="ln"/></g></svg></div>
+      <h3>À domicile</h3><p>Le professeur se déplace chez vous, à Casablanca, à heure fixe et avec tout le matériel.</p><span class="btn">Voir comment ça se passe</span>
+    </a>
+    <a class="format" href="#/en-ligne">
+      <div class="format-art" aria-hidden="true"><svg viewBox="0 0 320 120"><rect x="70" y="10" width="180" height="96" rx="10" class="ln"/><rect x="82" y="24" width="72" height="50" rx="6" class="ln ln-soft"/><rect x="166" y="24" width="72" height="50" rx="6" class="ln ln-soft"/><circle cx="118" cy="44" r="9" class="ln"/><circle cx="202" cy="44" r="9" class="ln"/><path d="M104 66a14 10 0 0 1 28 0M188 66a14 10 0 0 1 28 0M120 90h80" class="ln"/></svg></div>
+      <h3>En ligne</h3><p>Des cours en visio, en direct, avec un tableau partagé et des supports interactifs. Où que vous soyez.</p><span class="btn">Voir comment ça se passe</span>
+    </a>
   </div>
 </div></section>
 
-<section class="section tint" id="methode"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">La méthode</p><h2>Apprendre sans peur de se tromper.</h2><p class="intro">Avant les règles et les exercices, il y a la confiance. Chaque leçon est pensée pour faire participer votre enfant.</p></div>
-  <div class="methods">
-    <article class="method"><span class="num">1</span><h3>Découvrir son niveau</h3><p>Nous échangeons sur ses besoins : découverte de l’anglais, soutien scolaire ou envie de mieux s’exprimer.</p></article>
-    <article class="method"><span class="num">2</span><h3>Apprendre du vrai anglais</h3><p>Grammaire, vocabulaire, écoute et expression orale, avec des exemples concrets et des situations réelles.</p></article>
-    <article class="method"><span class="num">3</span><h3>Construire des progrès</h3><p>Nous reprenons les acquis, adaptons les activités et échangeons avec les parents sur ce qui mérite d’être travaillé.</p></article>
+<section class="section tint" id="programmes"><div class="wrap">
+  <div class="section-head"><p class="eyebrow">Les programmes</p><h2>Des cours concrets. Voici des extraits.</h2><p class="intro">Choisissez un programme : vous verrez ce que votre enfant apprend réellement, avec un extrait de cours et un exercice à essayer.</p></div>
+  <div class="prog">
+    <div class="ptabs" id="ptabs" role="tablist" aria-label="Programmes"></div>
+    <div class="ppanel" id="ppanel" role="tabpanel" aria-live="polite"></div>
   </div>
 </div></section>
 
-<section class="section" id="professeur"><div class="wrap">
-  <div class="teacher">
-    <div class="profile-art"><span class="pbadge">Certifié TEFL</span><div class="monogram" aria-hidden="true">hg.</div><div><div class="sign">Hamza Ghouzlani</div><p>English tutor · Casablanca, Maroc</p></div></div>
-    <div class="bio">
-      <p class="eyebrow">Votre professeur</p>
-      <h2>Bonjour, moi c’est Hamza.</h2>
-      <p>Professeur d’anglais certifié TEFL. Je suis arrivé en Chine sans connaître un mot de chinois, et je l’ai appris seul jusqu’à pouvoir négocier, discuter et me faire des amis. Je sais ce que vit un élève qui débute.</p>
-      <div class="stats"><div class="stat"><b data-n="5">5</b><span>langues parlées</span></div><div class="stat"><b data-n="120">120</b><span>heures de formation TEFL</span></div></div>
-      <div class="tefl"><strong>Teaching English as a Foreign Language</strong><div class="tags"><span>Jeunes apprenants</span><span>Business English</span><span>Grammar Advisor</span></div><small>Spécialisations Bridge, incluses dans la formation TEFL.</small></div>
-      <div class="qlinks"><a class="btn" href="#contact">Me contacter</a><a class="btn btn-soft" href="#video" id="video-link" hidden>Voir ma vidéo</a></div>
-    </div>
+<section class="section" id="test"><div class="wrap test-grid">
+  <div class="test-copy"><p class="eyebrow">Test de niveau</p><h2>Où en est votre enfant ?</h2><p>8 questions, de A1 à B2, à faire ensemble en 3 minutes. À la fin : une estimation de son niveau et le programme qui lui correspond.</p><ul class="levels"><li><b>A1</b>Débutant</li><li><b>A2</b>Élémentaire</li><li><b>B1</b>Intermédiaire</li><li><b>B2</b>Avancé</li></ul><p class="small">Estimation indicative. Le niveau exact est confirmé lors de la séance d’évaluation.</p></div>
+  <div class="quiz" id="quiz" aria-live="polite"><noscript>Activez JavaScript pour faire le test.</noscript></div>
+</div></section>
+
+<section class="section tint" id="professeur"><div class="wrap teacher">
+  <div class="profile-art" id="profile-art"><span class="pbadge">Certifié TEFL</span><div class="monogram" aria-hidden="true">hg.</div><div><div class="sign">Hamza Ghouzlani</div><p>English tutor · Casablanca</p></div></div>
+  <div class="bio">
+    <p class="eyebrow">Le professeur</p>
+    <h2>Bonjour, moi c’est Hamza.</h2>
+    <p>Professeur d’anglais certifié TEFL. Je suis arrivé en Chine pour mes études sans connaître un mot de chinois, et je l’ai appris seul jusqu’à pouvoir négocier, discuter et me faire des amis. Je sais ce que vit un élève qui débute.</p>
+    <dl class="facts"><div><dt>5</dt><dd>langues parlées</dd></div><div><dt>120 h</dt><dd>de formation TEFL</dd></div><div><dt>3</dt><dd>spécialisations : jeunes apprenants, Business English, grammaire</dd></div></dl>
+    <div class="vblock" id="video" hidden><div class="video-frame" id="video-frame"></div></div>
+    <div class="actions"><a class="btn" href="#contact">Écrire à Hamza</a></div>
   </div>
-  <div class="vblock" id="video" hidden><h3>Écoutez-moi parler anglais.</h3><div class="video-frame" id="video-frame"></div></div>
-</div></section>
-
-<section class="section tint" id="services"><div class="wrap">
-  <div class="section-head"><p class="eyebrow">Les programmes</p><h2>Un cours pour chaque besoin.</h2></div>
-  <div class="goals"><div class="glist" role="tablist" aria-label="Objectifs"><button type="button" class="gbtn" role="tab" aria-selected="true">Anglais scolaire</button><button type="button" class="gbtn" role="tab" aria-selected="false">Partir de zéro</button><button type="button" class="gbtn" role="tab" aria-selected="false">Accent et prononciation</button><button type="button" class="gbtn" role="tab" aria-selected="false">Conversation</button></div><div class="gpanel" id="gpanel" role="tabpanel" aria-live="polite"></div></div>
-</div></section>
-
-<section class="section lesson" id="lecon"><div class="wrap lesson-grid">
-  <div class="lesson-copy"><p class="eyebrow">Let’s practice</p><h2>Et si on essayait ensemble ?</h2><p>Une petite activité gratuite à faire avec votre enfant. Choisissez son niveau, écoutez les questions et découvrez quelques mots en anglais.</p><p class="small">5 questions · Sans inscription · Sans note</p></div>
-  <div class="game"><div class="game-top"><span class="game-tag">Mini English Lab</span><div class="level" aria-label="Niveau de la mini-leçon"><button data-level="beginner" aria-pressed="true">Débutant</button><button data-level="plus" aria-pressed="false">Un peu plus</button></div></div><div id="quiz" aria-live="polite"></div><noscript>Activez JavaScript pour jouer à la mini-leçon.</noscript></div>
 </div></section>
 
 <section class="section" id="questions"><div class="wrap faq">
-  <div class="faq-intro"><p class="eyebrow">Pour les parents</p><h2>Vos questions.</h2><p>Un premier échange permet de trouver le format qui correspond à votre enfant.</p></div>
-  <div><details><summary>Mon enfant ne parle pas du tout anglais. Peut-il commencer ?</summary><p>Oui. Les activités peuvent commencer avec des mots très simples, des images, des sons et de petites phrases.</p></details><details><summary>Les cours sont-ils individuels ?</summary><p>Oui, le format proposé est un cours pour un enfant à la fois, afin de respecter son rythme et ses besoins.</p></details><details><summary>Comment se passent les cours en ligne ?</summary><p>Nous choisissons un créneau et utilisons un outil de visioconférence. Une connexion internet et un appareil avec microphone suffisent pour commencer.</p></details><details><summary>Quels sont les tarifs et les horaires ?</summary><p>Contactez-moi pour discuter du format, du niveau, de la durée des cours et des disponibilités avant de convenir d’un tarif.</p></details><details><summary>Comment puis-je suivre les progrès de mon enfant ?</summary><p>Nous pouvons échanger régulièrement sur les activités réalisées, les points acquis et les prochaines étapes.</p></details></div>
+  <div class="faq-intro"><p class="eyebrow">Pour les parents</p><h2>Vos questions.</h2></div>
+  <div><details><summary>Mon enfant ne parle pas du tout anglais. Peut-il commencer ?</summary><p>Oui. Le programme « Partir de zéro » commence par les sons, se présenter et les premières phrases.</p></details><details><summary>Les cours sont-ils individuels ?</summary><p>Oui, un enfant à la fois, pour respecter son rythme et ses besoins.</p></details><details><summary>De quoi a-t-on besoin pour les cours en ligne ?</summary><p>Un ordinateur ou une tablette, une connexion internet et, si possible, un casque avec micro. Nous testons tout ensemble avant le premier cours.</p></details><details><summary>Quels sont les tarifs et les horaires ?</summary><p>Ils dépendent du format, du rythme et du niveau. Nous en parlons lors de l’appel découverte, avant tout engagement.</p></details><details><summary>Comment suivre les progrès de mon enfant ?</summary><p>Après chaque mois, vous recevez un bilan court : ce qui est acquis, ce qui reste à travailler et les prochaines étapes.</p></details></div>
 </div></section>
 
 <section class="contact-section" id="contact"><div class="wrap contact">
-  <div><p class="eyebrow">Premier contact</p><h2>Une belle aventure <em>commence ici.</em></h2><p>Parlez-moi de votre enfant et de ce que vous recherchez. Nous trouverons ensemble la meilleure façon de commencer.</p><div class="contact-links" id="direct-links" hidden><a class="btn btn-glass btn-sm" id="direct-wa" href="#contact">WhatsApp</a><a class="btn btn-glass btn-sm" id="direct-tel" href="#contact">Appeler</a></div><p class="small">Nous pouvons échanger en français, en darija ou en anglais.</p></div>
-  <form id="contact-form"><div class="form-title">Préparer mon premier message</div><div class="fields"><div class="field full"><label for="parent">Votre prénom *</label><input id="parent" name="parent" autocomplete="given-name" maxlength="60" required placeholder="Votre prénom"></div><div class="field"><label for="age">Âge de l’enfant *</label><select id="age" name="age" required><option value="">Choisir</option><option>Moins de 6 ans</option><option>6–8 ans</option><option>9–12 ans</option><option>13 ans et plus</option></select></div><div class="field"><label for="format">Format souhaité *</label><select id="format" name="format" required><option value="">Choisir</option><option>À domicile</option><option>En ligne</option><option>À discuter</option></select></div><div class="field full"><label for="goal">Un mot sur vos attentes (facultatif)</label><textarea id="goal" name="goal" maxlength="500" placeholder="Débutant, soutien scolaire, conversation…"></textarea></div></div><button class="btn" id="submit" type="submit">Préparer le message</button><span class="small" id="form-note">Aucune donnée n’est enregistrée sur ce site. Le message est préparé localement.</span><div class="status" id="form-status" role="status"></div><div class="copybox" id="copybox" hidden><label class="small" for="draft">Votre message prêt à copier :</label><textarea readonly id="draft"></textarea><button type="button" class="btn btn-soft btn-sm" id="copy">Copier le message</button></div></form>
+  <div><p class="eyebrow">Premier contact</p><h2>Parlons de votre enfant.</h2><p>Un appel de quelques minutes suffit pour comprendre ses besoins et choisir le bon format. En français, en darija ou en anglais.</p><div class="contact-links"><a class="btn btn-light" data-call href="#">Planifier un appel</a><a class="btn btn-light" data-wa="Bonjour, je souhaite me renseigner sur les cours d’anglais de The Teacher.ma." href="#" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  <form id="contact-form"><div class="form-title">Ou préparez votre message</div><div class="fields"><div class="field full"><label for="parent">Votre prénom *</label><input id="parent" name="parent" autocomplete="given-name" maxlength="60" required placeholder="Votre prénom"></div><div class="field"><label for="age">Âge de l’enfant *</label><select id="age" name="age" required><option value="">Choisir</option><option>Moins de 6 ans</option><option>6–8 ans</option><option>9–12 ans</option><option>13–15 ans</option><option>16 ans et plus</option></select></div><div class="field"><label for="format">Format souhaité *</label><select id="format" name="format" required><option value="">Choisir</option><option>À domicile</option><option>En ligne</option><option>À discuter</option></select></div><div class="field full"><label for="goal">Un mot sur vos attentes (facultatif)</label><textarea id="goal" name="goal" maxlength="500" placeholder="Débutant, soutien scolaire, Bac, conversation…"></textarea></div></div><button class="btn btn-solid" id="submit" type="submit">Continuer sur WhatsApp</button><span class="small">Aucune donnée n’est enregistrée sur ce site. Vous vérifiez le message dans WhatsApp avant de l’envoyer.</span><div class="status" id="form-status" role="status"></div></form>
 </div></section>
 </main>
-<footer><div class="wrap footer"><a class="logo" href="#main"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M10 10h13M16.5 10v17" stroke="#FAF8F3"/><path d="M17 16h13M23.5 16v16" stroke="#FF6A3D"/></svg></span><span>the teacher<small>.ma</small></span></a><span>© <span id="year">2026</span> The Teacher.ma · Casablanca</span><button id="share" type="button">Partager le site</button><span id="share-status" role="status"></span></div></footer>
-<div class="mobile-cta"><a class="btn" href="#contact">Parlons de votre enfant</a></div>
-<script>
-// CONFIGURATION — remplacez les chaînes vides avant publication.
-// phone : numéro WhatsApp international sans + ni espaces (ex. 2126…)
-// video : chemin MP4 ou URL HTTPS d’une vidéo MP4. Tant qu’il est vide, le bloc vidéo reste masqué.
-// photo : chemin d’une photo de Hamza (portrait), affichée dans la carte « Votre professeur ».
-const CONFIG = { phone: '212644351240', video: '', photo: '', subtitles: '', website: 'https://theteacher.ma/' };
-const $=s=>document.querySelector(s);
-const menu=$('#menu'),nav=$('#navlinks');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Ouvrir le menu')}menu.addEventListener('click',()=>{if(nav.classList.contains('open'))closeMenu();else{nav.classList.add('open');menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Fermer le menu')}});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
-const phone=CONFIG.phone.replace(/\D/g,'');const ready=/^[1-9]\d{7,14}$/.test(phone)&&phone!=='212600000000';if(ready){$('#direct-wa').href='https://wa.me/'+phone;$('#direct-wa').target='_blank';$('#direct-wa').rel='noopener';$('#direct-tel').href='tel:+'+phone;$('#direct-links').hidden=false;$('#submit').textContent='Continuer sur WhatsApp';$('#form-note').textContent='Aucune donnée n’est enregistrée ici. Vous pourrez vérifier puis envoyer votre message dans WhatsApp.'}
-if(CONFIG.video){const video=document.createElement('video');video.src=CONFIG.video;video.controls=true;video.preload='metadata';video.playsInline=true;video.setAttribute('aria-label','Vidéo de présentation en anglais, sous-titrée en darija');if(CONFIG.subtitles){const tr=document.createElement('track');tr.kind='subtitles';tr.srclang='ar';tr.label='Darija';tr.src=CONFIG.subtitles;tr.default=true;video.appendChild(tr)}$('#video-frame').replaceChildren(video);$('#video').hidden=false;$('#video-link').hidden=false}
-if(CONFIG.photo){const pa=$('.profile-art');pa.classList.add('has-photo');pa.style.backgroundImage="linear-gradient(180deg,transparent 50%,rgba(10,21,42,.88)),url('"+String(CONFIG.photo).replace(/['"()]/g,'')+"')"}
-document.querySelectorAll('[data-format]').forEach(b=>b.addEventListener('click',()=>{$('#format').value=b.dataset.format;$('#contact').scrollIntoView({behavior:'smooth'})}));
-const BANK={beginner:[{art:'une pomme',q:'How do you say « une pomme » in English?',options:['Apple','Banana','Orange'],a:0,ex:'Apple = une pomme.'},{art:'un chat',q:'How do you say « un chat » in English?',options:['Dog','Cat','Bird'],a:1,ex:'Cat = un chat.'},{art:'bleu',q:'Which colour is « bleu »?',options:['Red','Green','Blue'],a:2,ex:'Blue = bleu.'},{art:'5',q:'How do you say this number?',options:['Three','Five','Seven'],a:1,ex:'Five = cinq.'},{art:'le soleil',q:'How do you say « le soleil » in English?',options:['Moon','Star','Sun'],a:2,ex:'Sun = le soleil.'}],plus:[{art:'Good …',q:'How do you greet someone in the morning?',options:['Good night','Good morning','Goodbye'],a:1,ex:'Good morning = bonjour, le matin.'},{art:'I … a book.',q:'Choose the correct sentence.',options:['I has a book.','I having a book.','I have a book.'],a:2,ex:'Avec I, on utilise have.'},{art:'The dog … happy.',q:'Complete the sentence.',options:['is','are','am'],a:0,ex:'The dog is happy = Le chien est heureux.'},{art:'I drink …',q:'What do you drink?',options:['A chair','Milk','A pencil'],a:1,ex:'Milk = du lait.'},{art:'I go … school.',q:'Complete the sentence.',options:['in','at','to'],a:2,ex:'I go to school = Je vais à l’école.'}]};
-let level='beginner',i=0,score=0,answered=false;const quiz=$('#quiz');function reset(l=level){level=l;i=0;score=0;answered=false;document.querySelectorAll('[data-level]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.level===level)));draw()}
-function speak(text){if(!('speechSynthesis'in window)){return false}try{speechSynthesis.cancel();const utter=new SpeechSynthesisUtterance(text);utter.lang='en-GB';utter.rate=.83;utter.onerror=()=>{const f=$('#feedback');if(f&&!answered)f.textContent='Lecture audio indisponible sur cet appareil.'};speechSynthesis.speak(utter);return true}catch{return false}}
-function draw(){const set=BANK[level];answered=false;if(i>=set.length){quiz.innerHTML=`<div class="progress"><span style="width:100%"></span></div><div class="result"><div class="game-tag">Well done!</div><div class="score">${score}/${set.length}</div><h3>Bravo, tu as terminé !</h3><p>Chaque mot appris est un petit pas en avant. Tu peux réessayer ou découvrir l’autre niveau.</p><div class="actions"><button class="btn btn-soft next" id="again">Rejouer</button><a class="btn next" href="#contact">Découvrir les cours</a></div></div>`;$('#again').onclick=()=>reset();return}const q=set[i];quiz.innerHTML=`<div class="progress" role="progressbar" aria-label="Progression" aria-valuemin="0" aria-valuemax="${set.length}" aria-valuenow="${i}"><span style="width:${i/set.length*100}%"></span></div><div class="qtop"><span>Question ${i+1} / ${set.length}</span><button class="sound" id="listen" aria-label="Écouter la question en anglais" title="Écouter"><svg class="icon"><use href="#sound"/></svg></button></div><div class="question-art">${q.art}</div><div class="question" lang="en">${q.q}</div><div class="options"></div><div class="game-bottom"><div class="feedback" id="feedback">Choisis la bonne réponse.</div><button class="btn next" id="next" hidden>${i===set.length-1?'Voir le résultat':'Suivant'}</button></div>`;$('#listen').onclick=()=>{if(!speak(q.q+' '+q.options.join('. ')))$('#feedback').textContent='Lecture audio indisponible sur cet appareil.'};q.options.forEach((o,k)=>{const b=document.createElement('button');b.className='option';b.lang='en';b.textContent=o;b.onclick=()=>{if(answered)return;answered=true;if(k===q.a)score++;quiz.querySelectorAll('.option').forEach((x,n)=>{x.disabled=true;if(n===q.a){x.classList.add('correct');x.setAttribute('aria-label',x.textContent+', bonne réponse')}else if(n===k)x.classList.add('wrong')});$('#feedback').textContent=(k===q.a?'Excellent ! ':'Bien essayé ! ')+q.ex;$('.progress span').style.width=(i+1)/set.length*100+'%';$('.progress').setAttribute('aria-valuenow',i+1);$('#next').hidden=false;$('#next').focus()};$('.options').append(b)});$('#next').onclick=()=>{if(!answered)return;i++;draw();if($('#listen'))$('#listen').focus();else $('#again').focus()}}
-document.querySelectorAll('[data-level]').forEach(b=>b.onclick=()=>reset(b.dataset.level));reset();
-$('#contact-form').addEventListener('submit',e=>{e.preventDefault();const d=new FormData(e.currentTarget);const message=`Bonjour, je souhaite me renseigner sur les cours d’anglais de The Teacher.ma.\n\nPrénom : ${d.get('parent').trim()}\nÂge de l’enfant : ${d.get('age')}\nFormat : ${d.get('format')}${d.get('goal').trim()?'\nAttentes : '+d.get('goal').trim():''}\n\nMerci !`;$('#draft').value=message;$('#copybox').hidden=false;if(ready){window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(message),'_blank','noopener');$('#form-status').textContent='Vérifiez et envoyez le message dans WhatsApp. Si la fenêtre ne s’ouvre pas, copiez le message ci-dessous.'}else{$('#form-status').textContent='Le contact WhatsApp n’est pas encore configuré. Votre message est prêt à copier ; il n’a pas été envoyé.'}});
-async function copyText(value){try{if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);return true}}catch{}return false}$('#copy').onclick=async()=>{if(await copyText($('#draft').value))$('#form-status').textContent='Message copié. Il n’a pas été envoyé.';else{$('#draft').focus();$('#draft').select();$('#form-status').textContent='Sélectionnez et copiez le message ci-dessus.'}};
-$('#share').onclick=async()=>{const url=location.protocol==='file:'?CONFIG.website:location.href.split('#')[0];try{if(navigator.share){await navigator.share({title:'The Teacher.ma',text:'Cours particuliers d’anglais pour enfants',url});return}}catch(e){if(e.name==='AbortError')return}$('#share-status').textContent=await copyText(url)?'Lien copié.':url};$('#year').textContent=new Date().getFullYear();
-</script>
-<script>
-(function(){
-var h=document.querySelector('header');function f(){h.classList.toggle('scrolled',scrollY>40)}f();addEventListener('scroll',f,{passive:true});
-var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
-var rot=document.getElementById('rot'),W=['à son rythme.','sans peur.','avec le sourire.','avec confiance.'],k=0;
-if(rot&&!rm){setInterval(function(){rot.classList.add('out');setTimeout(function(){k=(k+1)%W.length;rot.textContent=W[k];rot.classList.remove('out')},450)},3200)}
-function cnt(b){var t=+b.dataset.n,st=null;if(rm)return;(function f(ts){st=st||ts;var p=Math.min((ts-st)/1400,1);b.textContent=Math.round(t*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(0)}
-if('IntersectionObserver'in window){var io=new IntersectionObserver(function(a){a.forEach(function(x){if(x.isIntersecting){cnt(x.target);io.unobserve(x.target)}})},{threshold:.6});document.querySelectorAll('.stat b').forEach(function(b){io.observe(b)})}
-var G=[{t:'Anglais scolaire',d:'Un soutien solide pour réussir en classe et préparer les examens : grammaire, vocabulaire, compréhension et expression.',g:['Programme scolaire','Préparation aux examens','Grammaire','Expression écrite et orale']},
-{t:'Partir de zéro',d:'On repart des bases, avec des explications claires et sans pression, pour construire un anglais solide.',g:['Bases de l’anglais','Vocabulaire essentiel','Premières phrases']},
-{t:'Accent et prononciation',d:'Un travail précis sur la prononciation, l’intonation et la fluidité pour s’exprimer avec un accent clair et naturel.',g:['Prononciation','Intonation','Fluidité']},
-{t:'Conversation',d:'L’anglais utile pour communiquer en situation réelle : vie courante, voyages, études et travail.',g:['Conversation','Vie quotidienne','Anglais professionnel']}];
-var gl=[].slice.call(document.querySelectorAll('.gbtn')),gp=document.getElementById('gpanel');
-function show(i){gl.forEach(function(b,k){b.setAttribute('aria-selected',k===i)});var g=G[i];
-gp.innerHTML='<h3>'+g.t+'</h3><p>'+g.d+'</p><div class="tags">'+g.g.map(function(x){return'<span>'+x+'</span>'}).join('')+'</div><button class="btn" type="button" id="ggo">Demander ce cours</button>';
-gp.classList.remove('swap');void gp.offsetWidth;gp.classList.add('swap');
-document.getElementById('ggo').onclick=function(){var f=document.getElementById('goal');if(f){f.value='Je suis intéressé(e) par : '+g.t.toLowerCase()+' ('+g.g.join(', ').toLowerCase()+').'}document.getElementById('contact').scrollIntoView({behavior:'smooth'})}}
-gl.forEach(function(b,i){b.addEventListener('click',function(){show(i)});b.addEventListener('keydown',function(e){if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();var n=(i+(e.key==='ArrowDown'?1:gl.length-1))%gl.length;gl[n].focus();show(n)}})});
-if(gp)show(0);
-var hz=document.documentElement,tb=document.getElementById('tsz'),L=['','t1','t2'],N=['Aa','A+','A++'],T=['normale','grande','très grande'],z=0;
-try{z=+localStorage.getItem('tt-sz')||0}catch(e){}
-function ap(){L.forEach(function(c){if(c)hz.classList.remove(c)});if(L[z])hz.classList.add(L[z]);tb.textContent=N[z];tb.setAttribute('aria-label','Taille du texte : '+T[z]+'. Toucher pour changer.')}
-ap();tb.addEventListener('click',function(){z=(z+1)%3;ap();try{localStorage.setItem('tt-sz',z)}catch(e){}});
-})();
-</script>
+<footer><div class="wrap footer"><a class="logo" href="#top"><span class="mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none" stroke-width="2.6" stroke-linecap="round"><path d="M10 10h13M16.5 10v17" stroke="#fff"/><path d="M17 16h13M23.5 16v16" stroke="#A9C1FF"/></svg></span><span>the teacher<small>.ma</small></span></a><span>© <span id="year">2026</span> The Teacher.ma · Casablanca</span><button id="share" class="btn" type="button">Partager le site</button><span id="share-status" role="status"></span></div></footer>
+
+<!-- ============ Format pages ============ -->
+<section class="page" id="page-domicile" role="dialog" aria-modal="true" aria-labelledby="pd-title" hidden data-lenis-prevent>
+  <div class="page-bar"><div class="wrap page-bar-in"><span class="logo"><span>the teacher<small>.ma</small></span></span><button class="btn" type="button" data-close>Retour au site</button></div></div>
+  <div class="wrap page-in">
+    <p class="eyebrow">À domicile · Casablanca</p>
+    <h2 id="pd-title" tabindex="-1">Le professeur vient chez vous.</h2>
+    <p class="intro">À l’heure, avec tout le matériel, dans un cadre que votre enfant connaît déjà.</p>
+    <div class="ride" aria-label="Animation : le professeur se déplace à moto entre plusieurs quartiers de Casablanca" role="img">
+      <svg viewBox="0 0 1000 330" class="ride-svg" aria-hidden="true">
+        <g class="city">
+          <path d="M20 268v-60h40v60M70 268v-96h34v96M114 268v-44h40v44" class="ln ln-soft"/>
+          <path d="M78 190h18M78 210h18M78 230h18" class="ln ln-faint"/>
+          <path d="M230 268v-34h70v34M240 234v-12h50v12M253 222V92h24v130M248 92h34l-4-14h-26zM265 78V62" class="ln"/><circle cx="265" cy="57" r="4" class="ln"/>
+          <path d="M257 120h16M257 150h16M257 180h16" class="ln ln-faint"/>
+          <text x="265" y="290" class="lbl" text-anchor="middle">Hassan II</text>
+          <path d="M330 268v-70h44v70M384 268v-40h32v40" class="ln ln-soft"/>
+          <path d="M520 268c2-40 0-70 6-96M526 172c-14-10-30-8-40 2M526 172c12-12 30-12 40-2M526 172c-6-14-2-26 8-32" class="ln ln-soft"/>
+          <path d="M560 268v-60h40v60" class="ln ln-soft"/>
+          <path d="M630 268V96h40v172M686 268V96h40v172M630 96l20-16 20 16M686 96l20-16 20 16M670 150h16" class="ln"/>
+          <path d="M640 120h20M640 140h20M640 160h20M640 180h20M696 120h20M696 140h20M696 160h20M696 180h20" class="ln ln-faint"/>
+          <text x="678" y="290" class="lbl" text-anchor="middle">Twin Center</text>
+          <path d="M760 268v-62h40v62M900 268v-100h36v100M946 268v-48h40v48" class="ln ln-soft"/>
+          <path d="M0 268h1000" class="ln"/>
+          <path d="M0 312h1000" class="ln ln-faint dash"/>
+        </g>
+        <g class="pin pin-1"><path d="M120 268v-20" class="ln"/><circle cx="120" cy="244" r="6" class="dot"/></g>
+        <g class="pin pin-2"><path d="M470 268v-20" class="ln"/><circle cx="470" cy="244" r="6" class="dot"/></g>
+        <g class="pin pin-3"><path d="M850 268v-20" class="ln"/><circle cx="850" cy="244" r="6" class="dot"/></g>
+        <g class="scooter"><g class="bob">
+          <g class="wheel"><circle cx="0" cy="0" r="12" class="ln fillw"/><path d="M0-12V12M-12 0h24" class="ln ln-faint"/></g>
+          <g class="wheel" transform="translate(56 0)"><circle cx="0" cy="0" r="12" class="ln fillw"/><path d="M0-12V12M-12 0h24" class="ln ln-faint"/></g>
+          <path d="M0 0h18l8-18h20l10 18M46-18l6-20h10" class="ln"/>
+          <path d="M-14-28h24v16h-24z" class="ln fillw"/><path d="M-8-28v-6h12v6" class="ln"/>
+          <path d="M24-18l6-24 12 2-4 12h14" class="ln"/>
+          <circle cx="34" cy="-52" r="9" class="ln fillw"/><path d="M25-54a9 9 0 0 1 18 0z" class="helmet"/>
+        </g></g>
+      </svg>
+      <div class="bubbles" aria-hidden="true">
+        <div class="bubble b1"><b>17:00 · Maârif</b>Arrivé à l’heure. Cours débutant, 7 ans.</div>
+        <div class="bubble b2"><b>18:15 · Gauthier</b>Révision du present perfect avant le contrôle.</div>
+        <div class="bubble b3"><b>19:30 · Anfa</b>Conversation en anglais, lycée.</div>
+      </div>
+    </div>
+    <p class="ride-note">Exemple de tournée. Le quartier et l’horaire sont fixés avec vous.</p>
+    <h3 class="steps-title">Comment ça se passe</h3>
+    <ol class="steps">
+      <li><b>Appel découverte</b><span>Quelques minutes au téléphone : âge, niveau, objectifs, quartier et disponibilités.</span></li>
+      <li><b>Séance d’évaluation chez vous</b><span>Un premier cours pour mesurer le niveau à l’oral et à l’écrit, et faire connaissance.</span></li>
+      <li><b>Programme sur mesure</b><span>Des objectifs clairs, un rythme adapté et un créneau fixe chaque semaine.</span></li>
+      <li><b>Cours réguliers à domicile</b><span>Le professeur arrive à l’heure, avec les supports et les exercices.</span></li>
+      <li><b>Bilan mensuel aux parents</b><span>Ce qui est acquis, ce qui reste à travailler, les prochaines étapes.</span></li>
+    </ol>
+    <div class="page-cta"><p>La première étape est un simple appel.</p><div class="actions"><a class="btn btn-solid" data-call href="#">Planifier un appel</a><a class="btn" data-wa="Bonjour, je souhaite des cours d’anglais à domicile à Casablanca pour mon enfant." href="#" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  </div>
+</section>
+
+<section class="page" id="page-en-ligne" role="dialog" aria-modal="true" aria-labelledby="po-title" hidden data-lenis-prevent>
+  <div class="page-bar"><div class="wrap page-bar-in"><span class="logo"><span>the teacher<small>.ma</small></span></span><button class="btn" type="button" data-close>Retour au site</button></div></div>
+  <div class="wrap page-in">
+    <p class="eyebrow">En ligne · en direct</p>
+    <h2 id="po-title" tabindex="-1">Un vrai cours, en visio.</h2>
+    <p class="intro">Le professeur et votre enfant se voient, se parlent et écrivent sur le même tableau, en temps réel.</p>
+    <div class="call" role="img" aria-label="Animation : un cours d’anglais en visio avec un tableau partagé">
+      <div class="call-bar" aria-hidden="true"><span class="rec"></span>Cours en ligne · 18:00<span class="call-live">En direct</span></div>
+      <div class="call-body" aria-hidden="true">
+        <div class="tiles"><div class="tile"><span class="av">H</span><span class="tn">Hamza · professeur</span><span class="wave"><i></i><i></i><i></i></span></div><div class="tile"><span class="av av2">A</span><span class="tn">Élève</span><span class="wave w2"><i></i><i></i><i></i></span></div></div>
+        <div class="board">
+          <div class="board-h">Tableau partagé</div>
+          <p class="bl l1" lang="en">I <u>have visited</u> Marrakech.</p>
+          <p class="bl l2"><span class="tag">have + participe passé</span> = present perfect</p>
+          <p class="bl l3" lang="en">She <u>has finished</u> her homework.</p>
+          <div class="chat c1" lang="en">Can I say “I have been to Rabat”?</div>
+          <div class="chat c2" lang="en">Yes, exactly! Well done.</div>
+        </div>
+      </div>
+    </div>
+    <h3 class="steps-title">Comment ça se passe</h3>
+    <ol class="steps">
+      <li><b>Appel découverte</b><span>Au téléphone ou en visio : âge, niveau, objectifs et disponibilités.</span></li>
+      <li><b>Test de niveau en visio</b><span>Une courte séance à l’oral et quelques exercices pour situer son niveau.</span></li>
+      <li><b>Bilan et programme</b><span>Vous recevez ses points forts, ses points à travailler et le programme proposé.</span></li>
+      <li><b>Mise en place</b><span>Lien de visio, supports partagés, test du son et de l’image ensemble.</span></li>
+      <li><b>Cours en direct et suivi</b><span>Des cours réguliers à heure fixe, et un bilan mensuel pour les parents.</span></li>
+    </ol>
+    <p class="need"><b>Il suffit de :</b> un ordinateur ou une tablette, une connexion internet et, si possible, un casque avec micro.</p>
+    <div class="page-cta"><p>La première étape est un simple appel.</p><div class="actions"><a class="btn btn-solid" data-call href="#">Planifier un appel</a><a class="btn" data-wa="Bonjour, je souhaite des cours d’anglais en ligne pour mon enfant." href="#" target="_blank" rel="noopener">Écrire sur WhatsApp</a></div></div>
+  </div>
+</section>
+
+<div class="mobile-cta"><a class="btn btn-solid" href="#contact">Parlons de votre enfant</a></div>
+<script src="assets/app.js"></script>
 <script src="assets/vendor/gsap.min.js" defer></script>
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/SplitText.min.js" defer></script>

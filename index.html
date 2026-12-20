@@ -93,7 +93,7 @@
 // phone : numéro WhatsApp international sans + ni espaces (ex. 2126…)
 // video : chemin MP4 ou URL HTTPS d’une vidéo MP4. Tant qu’il est vide, le bloc vidéo reste masqué.
 // photo : chemin d’une photo de Hamza (portrait), affichée dans la carte « Votre professeur ».
-const CONFIG = { phone: '', video: '', photo: '', subtitles: '', website: 'https://theteacher.ma/' };
+const CONFIG = { phone: '212644351240', video: '', photo: '', subtitles: '', website: 'https://theteacher.ma/' };
 const $=s=>document.querySelector(s);
 const menu=$('#menu'),nav=$('#navlinks');function closeMenu(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Ouvrir le menu')}menu.addEventListener('click',()=>{if(nav.classList.contains('open'))closeMenu();else{nav.classList.add('open');menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Fermer le menu')}});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',closeMenu));document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 const phone=CONFIG.phone.replace(/\D/g,'');const ready=/^[1-9]\d{7,14}$/.test(phone)&&phone!=='212600000000';if(ready){$('#direct-wa').href='https://wa.me/'+phone;$('#direct-wa').target='_blank';$('#direct-wa').rel='noopener';$('#direct-tel').href='tel:+'+phone;$('#direct-links').hidden=false;$('#submit').textContent='Continuer sur WhatsApp';$('#form-note').textContent='Aucune donnée n’est enregistrée ici. Vous pourrez vérifier puis envoyer votre message dans WhatsApp.'}
